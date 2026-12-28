@@ -1,0 +1,6 @@
+{
+  "name": "SIDesa Sentebang — Data Penduduk & Surat Desa",
+  "description": "Aplikasi web terintegrasi Google Sheets untuk mengelola data penduduk desa dengan pencarian, filter, input manual & scan foto KTP/KK, dashboard statistik, laporan PDF, ekspor data, dan surat menyurat otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
